@@ -4,3 +4,7 @@ NetworkInfraMonitor is organised as a Netbeans 8.2 project. It is a web applicat
 Define several IP ranges as monitors and start probing the monitors.
 
 ![Configuration](https://github.com/TomBitDe/NetworkInfraMonitor/blob/master/docu/Configuration.PNG)
+
+And see the results
+
+![Results](https://github.com/TomBitDe/NetworkInfraMonitor/blob/master/docu/Results.PNG)
